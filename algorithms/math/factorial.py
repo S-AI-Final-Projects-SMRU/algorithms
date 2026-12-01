@@ -33,9 +33,11 @@ def factorial(n: int, mod: int | None = None) -> int:
         >>> factorial(10)
         3628800
     """
-    if not (isinstance(n, int) and n >= 0):
+    if not (isinstance(n, int) and not isinstance(n, bool) and n >= 0):
         raise ValueError("'n' must be a non-negative integer.")
-    if mod is not None and not (isinstance(mod, int) and mod > 0):
+    if mod is not None and not (
+        isinstance(mod, int) and not isinstance(mod, bool) and mod > 0
+    ):
         raise ValueError("'mod' must be a positive integer")
     if mod == 1:
         return 0
@@ -66,9 +68,11 @@ def factorial_recur(n: int, mod: int | None = None) -> int:
         >>> factorial_recur(5)
         120
     """
-    if not (isinstance(n, int) and n >= 0):
+    if not (isinstance(n, int) and not isinstance(n, bool) and n >= 0):
         raise ValueError("'n' must be a non-negative integer.")
-    if mod is not None and not (isinstance(mod, int) and mod > 0):
+    if mod is not None and not (
+        isinstance(mod, int) and not isinstance(mod, bool) and mod > 0
+    ):
         raise ValueError("'mod' must be a positive integer.")
     if mod == 1:
         return 0
