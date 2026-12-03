@@ -8,8 +8,8 @@ all meetings (i.e. no two meetings overlap).
 Reference: https://leetcode.com/problems/meeting-rooms/
 
 Complexity:
-    Time:  O(n log n) best / O(n log n) average / O(n log n) worst
-    Space: O(1)
+    Time:  O(n) best / O(n log n) average / O(n log n) worst
+    Space: O(n)
 """
 
 from __future__ import annotations
