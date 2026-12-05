@@ -1,0 +1,34 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 13 items / 1 deselected / 12 selected
+
+tests/test_math.py::TestFactorial::test_factorial PASSED                 [  8%]
+tests/test_math.py::TestFactorial::test_factorial_fixture PASSED         [ 16%]
+tests/test_math.py::TestFactorial::test_factorial_invalid_mod_boundary PASSED [ 25%]
+tests/test_math.py::TestFactorial::test_factorial_invalid_mod_type PASSED [ 33%]
+tests/test_math.py::TestFactorial::test_factorial_invalid_n_type PASSED  [ 41%]
+tests/test_math.py::TestFactorial::test_factorial_mod_interior PASSED    [ 50%]
+tests/test_math.py::TestFactorial::test_factorial_mod_none PASSED        [ 58%]
+tests/test_math.py::TestFactorial::test_factorial_mod_one_at_one FAILED  [ 66%]
+tests/test_math.py::TestFactorial::test_factorial_mod_one_at_two PASSED  [ 75%]
+tests/test_math.py::TestFactorial::test_factorial_mod_one_at_zero FAILED [ 83%]
+tests/test_math.py::TestFactorial::test_factorial_mod_two PASSED         [ 91%]
+tests/test_math.py::TestFactorial::test_factorial_negative_boundary PASSED [100%]
+
+=================================== FAILURES ===================================
+_________________ TestFactorial.test_factorial_mod_one_at_one __________________
+tests/test_math.py:443: in test_factorial_mod_one_at_one
+    self.assertEqual(0, factorial(1, 1))
+E   AssertionError: 0 != 1
+_________________ TestFactorial.test_factorial_mod_one_at_zero _________________
+tests/test_math.py:440: in test_factorial_mod_one_at_zero
+    self.assertEqual(0, factorial(0, 1))
+E   AssertionError: 0 != 1
+=========================== short test summary info ============================
+FAILED tests/test_math.py::TestFactorial::test_factorial_mod_one_at_one - AssertionError: 0 != 1
+FAILED tests/test_math.py::TestFactorial::test_factorial_mod_one_at_zero - AssertionError: 0 != 1
+================== 2 failed, 10 passed, 1 deselected in 0.07s ==================
+Exit code: 1
