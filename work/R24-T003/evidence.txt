@@ -1,0 +1,207 @@
+R24-T003 - Meeting Rooms Verification
+
+Command: python3 work/R24-T003/check.py
+Python version: 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+Pytest version: 9.2.0
+Focused pytest command: ['/Users/lakshyakumar/algorithms/.venv/bin/python3', '-m', 'pytest', '-v', '-s', 'tests/test_meeting_rooms.py']
+
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 94 items
+
+tests/test_meeting_rooms.py::test_fixed_cases[pairs0-True] Input: [(3, 4), (1, 2), (2, 3)] | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_fixed_cases[pairs1-False] Input: [(2, 3), (2, 3), (1, 2)] | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_fixed_cases[pairs2-True] Input: [(1, 2), (2, 3), (3, 4)] | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_fixed_cases[pairs3-True] Input: [(3, 4), (2, 3), (1, 2)] | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_fixed_cases[pairs4-True] Input: [] | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_fixed_cases[pairs5-True] Input: [(1, 2)] | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_fixed_cases[pairs6-False] Input: [(1, 4), (2, 3)] | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_fixed_cases[pairs7-False] Input: [(1, 3), (2, 4)] | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_fixed_cases[pairs8-True] Input: [(1, 2), (2, 4)] | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs0] Input: () | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs1] Input: ((0, 1),) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs2] Input: ((0, 2),) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs3] Input: ((1, 2),) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs4] Input: ((2, 3),) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs5] Input: ((0, 1), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs6] Input: ((0, 1), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs7] Input: ((0, 1), (1, 2)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs8] Input: ((0, 1), (2, 3)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs9] Input: ((0, 2), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs10] Input: ((0, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs11] Input: ((0, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs12] Input: ((0, 2), (2, 3)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs13] Input: ((1, 2), (0, 1)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs14] Input: ((1, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs15] Input: ((1, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs16] Input: ((1, 2), (2, 3)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs17] Input: ((2, 3), (0, 1)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs18] Input: ((2, 3), (0, 2)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs19] Input: ((2, 3), (1, 2)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs20] Input: ((2, 3), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs21] Input: ((0, 1), (0, 1), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs22] Input: ((0, 1), (0, 1), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs23] Input: ((0, 1), (0, 1), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs24] Input: ((0, 1), (0, 1), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs25] Input: ((0, 1), (0, 2), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs26] Input: ((0, 1), (0, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs27] Input: ((0, 1), (0, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs28] Input: ((0, 1), (0, 2), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs29] Input: ((0, 1), (1, 2), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs30] Input: ((0, 1), (1, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs31] Input: ((0, 1), (1, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs32] Input: ((0, 1), (1, 2), (2, 3)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs33] Input: ((0, 1), (2, 3), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs34] Input: ((0, 1), (2, 3), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs35] Input: ((0, 1), (2, 3), (1, 2)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs36] Input: ((0, 1), (2, 3), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs37] Input: ((0, 2), (0, 1), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs38] Input: ((0, 2), (0, 1), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs39] Input: ((0, 2), (0, 1), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs40] Input: ((0, 2), (0, 1), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs41] Input: ((0, 2), (0, 2), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs42] Input: ((0, 2), (0, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs43] Input: ((0, 2), (0, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs44] Input: ((0, 2), (0, 2), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs45] Input: ((0, 2), (1, 2), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs46] Input: ((0, 2), (1, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs47] Input: ((0, 2), (1, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs48] Input: ((0, 2), (1, 2), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs49] Input: ((0, 2), (2, 3), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs50] Input: ((0, 2), (2, 3), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs51] Input: ((0, 2), (2, 3), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs52] Input: ((0, 2), (2, 3), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs53] Input: ((1, 2), (0, 1), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs54] Input: ((1, 2), (0, 1), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs55] Input: ((1, 2), (0, 1), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs56] Input: ((1, 2), (0, 1), (2, 3)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs57] Input: ((1, 2), (0, 2), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs58] Input: ((1, 2), (0, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs59] Input: ((1, 2), (0, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs60] Input: ((1, 2), (0, 2), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs61] Input: ((1, 2), (1, 2), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs62] Input: ((1, 2), (1, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs63] Input: ((1, 2), (1, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs64] Input: ((1, 2), (1, 2), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs65] Input: ((1, 2), (2, 3), (0, 1)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs66] Input: ((1, 2), (2, 3), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs67] Input: ((1, 2), (2, 3), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs68] Input: ((1, 2), (2, 3), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs69] Input: ((2, 3), (0, 1), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs70] Input: ((2, 3), (0, 1), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs71] Input: ((2, 3), (0, 1), (1, 2)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs72] Input: ((2, 3), (0, 1), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs73] Input: ((2, 3), (0, 2), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs74] Input: ((2, 3), (0, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs75] Input: ((2, 3), (0, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs76] Input: ((2, 3), (0, 2), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs77] Input: ((2, 3), (1, 2), (0, 1)) | Expected: True | Actual: True | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs78] Input: ((2, 3), (1, 2), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs79] Input: ((2, 3), (1, 2), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs80] Input: ((2, 3), (1, 2), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs81] Input: ((2, 3), (2, 3), (0, 1)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs82] Input: ((2, 3), (2, 3), (0, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs83] Input: ((2, 3), (2, 3), (1, 2)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+tests/test_meeting_rooms.py::test_generated_cases[pairs84] Input: ((2, 3), (2, 3), (2, 3)) | Expected: False | Actual: False | Unchanged: True
+PASSED
+
+============================== 94 passed in 0.04s ==============================
+
+
+Exit code: 0
