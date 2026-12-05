@@ -85,4 +85,3 @@ def test_repeated_same_object(values, expected):
     assert array == expected
 
     print("Repeated in-place sorting: verified")
-    
