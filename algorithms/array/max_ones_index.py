@@ -21,7 +21,11 @@ def max_ones_index(array: list[int]) -> int:
         array: Binary array containing only 0s and 1s.
 
     Returns:
-        Index of the 0 to flip, or -1 if no 0 exists.
+        Index of the 0 to flip, or -1 if the array is empty or contains
+        no zeros. If multiple zeros produce equally long runs, the
+        smallest index is returned.
+
+    The input array is not modified.
 
     Examples:
         >>> max_ones_index([1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1])
@@ -29,13 +33,13 @@ def max_ones_index(array: list[int]) -> int:
     """
     length = len(array)
     max_count = 0
-    max_index = -1
+    max_index = 0
     prev_zero = -1
     prev_prev_zero = -1
 
     for current in range(length):
         if array[current] == 0:
-            if prev_zero != -1 and current - prev_prev_zero > max_count:
+            if current - prev_prev_zero > max_count:
                 max_count = current - prev_prev_zero
                 max_index = prev_zero
 

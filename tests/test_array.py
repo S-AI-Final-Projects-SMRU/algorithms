@@ -219,6 +219,27 @@ class TestMaxOnesIndex(unittest.TestCase):
         self.assertEqual(3, max_ones_index([1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1]))
         self.assertEqual(-1, max_ones_index([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]))
 
+    def test_neighboring_input(self):
+        array = [1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1]
+        self.assertEqual(9, max_ones_index(array))
+
+    def test_empty_array(self):
+        self.assertEqual(-1, max_ones_index([]))
+
+    def test_single_zero(self):
+        self.assertEqual(0, max_ones_index([0]))
+
+    def test_all_zeros(self):
+        self.assertEqual(0, max_ones_index([0, 0, 0]))
+
+    def test_equal_runs(self):
+        self.assertEqual(1, max_ones_index([1, 0, 1, 0, 1]))
+
+    def test_input_not_mutated(self):
+        array = [1, 0, 1, 0, 1]
+        max_ones_index(array)
+        self.assertEqual([1, 0, 1, 0, 1], array)
+
 
 class TestMergeInterval(unittest.TestCase):
     def test_merge(self):

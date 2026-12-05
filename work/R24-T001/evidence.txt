@@ -1,0 +1,38 @@
+Task: R24-T001
+Runner: python3 work/R24-T001/check.py
+Python: 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+pytest: 9.2.0
+Command: ['/Users/lakshyakumar/algorithms/.venv/bin/python3', '-m', 'pytest', '-v', 'tests/test_array.py::TestMaxOnesIndex']
+
+Expected versus actual results:
+Input: [1, 1, 0, 0, 1, 0, 1, 1, 1, 0, 1, 1, 1] | Expected: 9 | Actual: 9 | PASS
+Input: [1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1] | Expected: 3 | Actual: 3 | PASS
+Input: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] | Expected: -1 | Actual: -1 | PASS
+Input: [1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1] | Expected: 9 | Actual: 9 | PASS
+Input: [] | Expected: -1 | Actual: -1 | PASS
+Input: [0] | Expected: 0 | Actual: 0 | PASS
+Input: [0, 0, 0] | Expected: 0 | Actual: 0 | PASS
+Input: [1, 0, 1, 0, 1] | Expected: 1 | Actual: 1 | PASS
+Mutation | Expected: [1, 0, 1, 0, 1] | Actual: [1, 0, 1, 0, 1] | PASS
+
+Direct checks: 9
+
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 7 items
+
+tests/test_array.py::TestMaxOnesIndex::test_all_zeros PASSED             [ 14%]
+tests/test_array.py::TestMaxOnesIndex::test_empty_array PASSED           [ 28%]
+tests/test_array.py::TestMaxOnesIndex::test_equal_runs PASSED            [ 42%]
+tests/test_array.py::TestMaxOnesIndex::test_input_not_mutated PASSED     [ 57%]
+tests/test_array.py::TestMaxOnesIndex::test_max_ones_index PASSED        [ 71%]
+tests/test_array.py::TestMaxOnesIndex::test_neighboring_input PASSED     [ 85%]
+tests/test_array.py::TestMaxOnesIndex::test_single_zero PASSED           [100%]
+
+============================== 7 passed in 0.02s ===============================
+
+
+Exit code: 0
