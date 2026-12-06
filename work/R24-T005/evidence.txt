@@ -1,0 +1,90 @@
+R24-T005 - Insertion Sort Repeatability
+
+Command: python3 work/R24-T005/check.py
+Python version: 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+Pytest version: 9.2.0
+Focused pytest command: ['/Users/lakshyakumar/algorithms/.venv/bin/python3', '-m', 'pytest', '-v', '-s', 'tests/test_insertion_sort_repeatability.py']
+External dependencies: None
+
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 14 items
+
+tests/test_insertion_sort_repeatability.py::test_repeatability[values0-expected0] First run | Input: [3, 1, 2] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Second run | Input: [3, 1, 2] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Intervening run | Input: [9, -4, 9, 0] | Expected: [-4, 0, 9, 9] | Actual: [-4, 0, 9, 9] | Same object: True
+Third run | Input: [3, 1, 2] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeatability and input isolation: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeatability[values1-expected1] First run | Input: [2, 2, 1] | Expected: [1, 2, 2] | Actual: [1, 2, 2] | Same object: True
+Second run | Input: [2, 2, 1] | Expected: [1, 2, 2] | Actual: [1, 2, 2] | Same object: True
+Intervening run | Input: [9, -4, 9, 0] | Expected: [-4, 0, 9, 9] | Actual: [-4, 0, 9, 9] | Same object: True
+Third run | Input: [2, 2, 1] | Expected: [1, 2, 2] | Actual: [1, 2, 2] | Same object: True
+Repeatability and input isolation: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeatability[values2-expected2] First run | Input: [1, 2, 3] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Second run | Input: [1, 2, 3] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Intervening run | Input: [9, -4, 9, 0] | Expected: [-4, 0, 9, 9] | Actual: [-4, 0, 9, 9] | Same object: True
+Third run | Input: [1, 2, 3] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeatability and input isolation: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeatability[values3-expected3] First run | Input: [3, 2, 1] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Second run | Input: [3, 2, 1] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Intervening run | Input: [9, -4, 9, 0] | Expected: [-4, 0, 9, 9] | Actual: [-4, 0, 9, 9] | Same object: True
+Third run | Input: [3, 2, 1] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeatability and input isolation: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeatability[values4-expected4] First run | Input: [] | Expected: [] | Actual: [] | Same object: True
+Second run | Input: [] | Expected: [] | Actual: [] | Same object: True
+Intervening run | Input: [9, -4, 9, 0] | Expected: [-4, 0, 9, 9] | Actual: [-4, 0, 9, 9] | Same object: True
+Third run | Input: [] | Expected: [] | Actual: [] | Same object: True
+Repeatability and input isolation: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeatability[values5-expected5] First run | Input: [1] | Expected: [1] | Actual: [1] | Same object: True
+Second run | Input: [1] | Expected: [1] | Actual: [1] | Same object: True
+Intervening run | Input: [9, -4, 9, 0] | Expected: [-4, 0, 9, 9] | Actual: [-4, 0, 9, 9] | Same object: True
+Third run | Input: [1] | Expected: [1] | Actual: [1] | Same object: True
+Repeatability and input isolation: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeatability[values6-expected6] First run | Input: [-3, 0, -1] | Expected: [-3, -1, 0] | Actual: [-3, -1, 0] | Same object: True
+Second run | Input: [-3, 0, -1] | Expected: [-3, -1, 0] | Actual: [-3, -1, 0] | Same object: True
+Intervening run | Input: [9, -4, 9, 0] | Expected: [-4, 0, 9, 9] | Actual: [-4, 0, 9, 9] | Same object: True
+Third run | Input: [-3, 0, -1] | Expected: [-3, -1, 0] | Actual: [-3, -1, 0] | Same object: True
+Repeatability and input isolation: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeated_same_object[values0-expected0] Initial sort | Input: [3, 1, 2] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeated sort | Input: [1, 2, 3] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeated in-place sorting: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeated_same_object[values1-expected1] Initial sort | Input: [2, 2, 1] | Expected: [1, 2, 2] | Actual: [1, 2, 2] | Same object: True
+Repeated sort | Input: [1, 2, 2] | Expected: [1, 2, 2] | Actual: [1, 2, 2] | Same object: True
+Repeated in-place sorting: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeated_same_object[values2-expected2] Initial sort | Input: [1, 2, 3] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeated sort | Input: [1, 2, 3] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeated in-place sorting: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeated_same_object[values3-expected3] Initial sort | Input: [3, 2, 1] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeated sort | Input: [1, 2, 3] | Expected: [1, 2, 3] | Actual: [1, 2, 3] | Same object: True
+Repeated in-place sorting: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeated_same_object[values4-expected4] Initial sort | Input: [] | Expected: [] | Actual: [] | Same object: True
+Repeated sort | Input: [] | Expected: [] | Actual: [] | Same object: True
+Repeated in-place sorting: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeated_same_object[values5-expected5] Initial sort | Input: [1] | Expected: [1] | Actual: [1] | Same object: True
+Repeated sort | Input: [1] | Expected: [1] | Actual: [1] | Same object: True
+Repeated in-place sorting: verified
+PASSED
+tests/test_insertion_sort_repeatability.py::test_repeated_same_object[values6-expected6] Initial sort | Input: [-3, 0, -1] | Expected: [-3, -1, 0] | Actual: [-3, -1, 0] | Same object: True
+Repeated sort | Input: [-3, -1, 0] | Expected: [-3, -1, 0] | Actual: [-3, -1, 0] | Same object: True
+Repeated in-place sorting: verified
+PASSED
+
+============================== 14 passed in 0.02s ==============================
+
+
+Final exit code: 0
