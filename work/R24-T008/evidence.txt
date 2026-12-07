@@ -1,0 +1,35 @@
+R24-T008 - Maximum Flow Failure Paths
+Python version: 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+Pytest version: 9.2.0
+Command: ['/Users/lakshyakumar/algorithms/.venv/bin/python3', '-m', 'pytest', '-v', '-s', 'tests/test_maximum_flow_failure.py', 'tests/test_graph.py', '-k', 'maximum_flow']
+
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 42 items / 36 deselected / 6 selected
+
+tests/test_maximum_flow_failure.py::test_unreachable_sink[graph0] Input: [[0, 0], [0, 0]]
+Expected flow: 0 | Actual: 0
+Input matrix unchanged
+PASSED
+tests/test_maximum_flow_failure.py::test_unreachable_sink[graph1] Input: [[0, 1, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+Expected flow: 0 | Actual: 0
+Input matrix unchanged
+PASSED
+tests/test_maximum_flow_failure.py::test_unreachable_sink[graph2] Input: [[0, 5, 0], [0, 0, 0], [0, 0, 0]]
+Expected flow: 0 | Actual: 0
+Input matrix unchanged
+PASSED
+tests/test_maximum_flow_failure.py::test_recovery_after_failure Failure flow: 0
+Recovery expected: 10 | Actual: 10
+Input matrix unchanged
+PASSED
+tests/test_graph.py::TestMaximumFlowBfs::test_maximum_flow_bfs PASSED
+tests/test_graph.py::TestMaximumFlowDfs::test_maximum_flow_dfs PASSED
+
+======================= 6 passed, 36 deselected in 0.03s =======================
+
+
+Final exit code: 0
