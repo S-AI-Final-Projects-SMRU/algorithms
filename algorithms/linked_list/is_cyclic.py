@@ -15,6 +15,8 @@ from __future__ import annotations
 
 
 class Node:
+    """Store val by reference and initialize next to None."""
+
     def __init__(self, x: object) -> None:
         self.val = x
         self.next: Node | None = None

@@ -329,7 +329,7 @@ tests/test_node_invariants.py::test_generated_chains[values99] Input: [10, 5, 7,
 Value ownership and node links: preserved
 PASSED
 
-============================= 105 passed in 0.07s ==============================
+============================= 105 passed in 0.03s ==============================
 
 
 Normal test exit code: 0
@@ -342,7 +342,7 @@ Expected: 1 failed test, exit code 1
 ============================= test session starts ==============================
 platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
 cachedir: .pytest_cache
-rootdir: /private/var/folders/zs/6f_9l1v96t73yh_jt9wvzwx80000gn/T/tmpd66dcbi3
+rootdir: /private/var/folders/zs/6f_9l1v96t73yh_jt9wvzwx80000gn/T/tmpqg4trgew
 configfile: pyproject.toml
 collecting ... collected 1 item
 
@@ -354,11 +354,11 @@ tests/test_node_invariants.py:55: in test_three_distinct_nodes
     check_chain(["A", "B", "C"])
 tests/test_node_invariants.py:13: in check_chain
     assert node.next is None
-E   assert <algorithms.linked_list.is_cyclic.Node object at 0x106f69fd0> is None
-E    +  where <algorithms.linked_list.is_cyclic.Node object at 0x106f69fd0> = <algorithms.linked_list.is_cyclic.Node object at 0x106f69fd0>.next
+E   assert <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0> is None
+E    +  where <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0> = <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0>.next
 =========================== short test summary info ============================
-FAILED tests/test_node_invariants.py::test_three_distinct_nodes - assert <algorithms.linked_list.is_cyclic.Node object at 0x106f69fd0> is None
- +  where <algorithms.linked_list.is_cyclic.Node object at 0x106f69fd0> = <algorithms.linked_list.is_cyclic.Node object at 0x106f69fd0>.next
+FAILED tests/test_node_invariants.py::test_three_distinct_nodes - assert <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0> is None
+ +  where <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0> = <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0>.next
 ============================== 1 failed in 0.03s ===============================
 
 
