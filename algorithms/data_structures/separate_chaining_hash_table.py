@@ -21,6 +21,20 @@ class _Node:
         key: The key stored in this node.
         value: The value stored in this node.
         next_node: Reference to the next node in the chain.
+
+    Examples:
+        >>> node = _Node('hello', 'world')
+        >>> node.key
+        'hello'
+        >>> node.value
+        'world'
+        >>> node.next is None
+        True
+        >>> node.next = _Node('python', 'language')
+        >>> node.next.key
+        'python'
+        >>> node.next.next is None
+        True
     """
 
     def __init__(

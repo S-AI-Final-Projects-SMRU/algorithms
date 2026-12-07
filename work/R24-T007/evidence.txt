@@ -1,0 +1,122 @@
+R24-T007 - Executable Documentation
+Python version: 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+Pytest version: 9.2.0
+
+Command: ['/Users/lakshyakumar/algorithms/.venv/bin/python3', '-m', 'doctest', '-v', 'algorithms/data_structures/separate_chaining_hash_table.py']
+Trying:
+    table = SeparateChainingHashTable()
+Expecting nothing
+ok
+Trying:
+    table.put('hello', 'world')
+Expecting nothing
+ok
+Trying:
+    len(table)
+Expecting:
+    1
+ok
+Trying:
+    table.get('hello')
+Expecting:
+    'world'
+ok
+Trying:
+    del table['hello']
+Expecting nothing
+ok
+Trying:
+    table.get('hello') is None
+Expecting:
+    True
+ok
+Trying:
+    node = _Node('hello', 'world')
+Expecting nothing
+ok
+Trying:
+    node.key
+Expecting:
+    'hello'
+ok
+Trying:
+    node.value
+Expecting:
+    'world'
+ok
+Trying:
+    node.next is None
+Expecting:
+    True
+ok
+Trying:
+    node.next = _Node('python', 'language')
+Expecting nothing
+ok
+Trying:
+    node.next.key
+Expecting:
+    'python'
+ok
+Trying:
+    node.next.next is None
+Expecting:
+    True
+ok
+11 items had no tests:
+    separate_chaining_hash_table
+    separate_chaining_hash_table.SeparateChainingHashTable.__delitem__
+    separate_chaining_hash_table.SeparateChainingHashTable.__getitem__
+    separate_chaining_hash_table.SeparateChainingHashTable.__init__
+    separate_chaining_hash_table.SeparateChainingHashTable.__len__
+    separate_chaining_hash_table.SeparateChainingHashTable.__setitem__
+    separate_chaining_hash_table.SeparateChainingHashTable.del_
+    separate_chaining_hash_table.SeparateChainingHashTable.get
+    separate_chaining_hash_table.SeparateChainingHashTable.hash
+    separate_chaining_hash_table.SeparateChainingHashTable.put
+    separate_chaining_hash_table._Node.__init__
+2 items passed all tests:
+   6 tests in separate_chaining_hash_table.SeparateChainingHashTable
+   7 tests in separate_chaining_hash_table._Node
+13 tests in 13 items.
+13 passed.
+Test passed.
+
+
+Exit code: 0
+
+Command: ['/Users/lakshyakumar/algorithms/.venv/bin/python3', '-m', 'pytest', '-v', '-s', 'tests/test_separate_chaining_example.py', 'tests/test_data_structures.py::TestSeparateChainingHashTable', 'tests/test_map.py::TestSeparateChainingHashTable']
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 16 items
+
+tests/test_separate_chaining_example.py::test_documented_example Initial length: 0
+Node: ('hello', 'world', None)
+Expected length: 1 | Actual: 1
+PASSED
+tests/test_separate_chaining_example.py::test_neighboring_collision_example Chain: hello -> python -> None
+Expected length: 2 | Actual: 2
+PASSED
+tests/test_data_structures.py::TestSeparateChainingHashTable::test_bracket_operators PASSED
+tests/test_data_structures.py::TestSeparateChainingHashTable::test_collision_handling PASSED
+tests/test_data_structures.py::TestSeparateChainingHashTable::test_delete PASSED
+tests/test_data_structures.py::TestSeparateChainingHashTable::test_get_missing PASSED
+tests/test_data_structures.py::TestSeparateChainingHashTable::test_len PASSED
+tests/test_data_structures.py::TestSeparateChainingHashTable::test_put_and_get PASSED
+tests/test_map.py::TestSeparateChainingHashTable::test_add_entry_bigger_than_table_size PASSED
+tests/test_map.py::TestSeparateChainingHashTable::test_delete_key PASSED
+tests/test_map.py::TestSeparateChainingHashTable::test_delete_key_and_reassign PASSED
+tests/test_map.py::TestSeparateChainingHashTable::test_get_none_if_key_missing_and_hash_collision PASSED
+tests/test_map.py::TestSeparateChainingHashTable::test_len_after_deletions PASSED
+tests/test_map.py::TestSeparateChainingHashTable::test_len_trivial PASSED
+tests/test_map.py::TestSeparateChainingHashTable::test_one_entry PASSED
+tests/test_map.py::TestSeparateChainingHashTable::test_two_entries_with_same_hash PASSED
+
+============================== 16 passed in 0.02s ==============================
+
+
+Exit code: 0
+Final exit code: 0
