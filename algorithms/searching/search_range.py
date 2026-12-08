@@ -26,6 +26,10 @@ def search_range(nums: list[int], target: int) -> list[int]:
         A two-element list ``[first, last]`` of indices, or ``[-1, -1]``
         if *target* is not present.
 
+    The input list is not modified.
+    The first index must identify the leftmost occurrence,
+    including when the target appears multiple times.
+
     Examples:
         >>> search_range([5, 7, 7, 8, 8, 8, 10], 8)
         [3, 5]
