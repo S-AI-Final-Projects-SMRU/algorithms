@@ -1,0 +1,38 @@
+Python: 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+pytest: 9.2.0
+Seed: 42
+Input size: V vertices, E = V - 1 edges
+Repetitions: 5 per size
+Heuristic: zero
+V=100, repetition=1, expected_cost=506, actual_cost=506, expected_path_length=100, actual_path_length=100, pushes=100, copied_elements=5049, time_ms=0.028792, correctness=PASS
+V=100, repetition=2, expected_cost=529, actual_cost=529, expected_path_length=100, actual_path_length=100, pushes=100, copied_elements=5049, time_ms=0.023583, correctness=PASS
+V=100, repetition=3, expected_cost=512, actual_cost=512, expected_path_length=100, actual_path_length=100, pushes=100, copied_elements=5049, time_ms=0.021084, correctness=PASS
+V=100, repetition=4, expected_cost=533, actual_cost=533, expected_path_length=100, actual_path_length=100, pushes=100, copied_elements=5049, time_ms=0.021250, correctness=PASS
+V=100, repetition=5, expected_cost=552, actual_cost=552, expected_path_length=100, actual_path_length=100, pushes=100, copied_elements=5049, time_ms=0.020625, correctness=PASS
+V=100: median=0.021250 ms, range=[0.020625, 0.028792] ms
+V=500, repetition=1, expected_cost=2679, actual_cost=2679, expected_path_length=500, actual_path_length=500, pushes=500, copied_elements=125249, time_ms=0.206125, correctness=PASS
+V=500, repetition=2, expected_cost=2666, actual_cost=2666, expected_path_length=500, actual_path_length=500, pushes=500, copied_elements=125249, time_ms=0.200250, correctness=PASS
+V=500, repetition=3, expected_cost=2679, actual_cost=2679, expected_path_length=500, actual_path_length=500, pushes=500, copied_elements=125249, time_ms=0.205500, correctness=PASS
+V=500, repetition=4, expected_cost=2805, actual_cost=2805, expected_path_length=500, actual_path_length=500, pushes=500, copied_elements=125249, time_ms=0.201083, correctness=PASS
+V=500, repetition=5, expected_cost=2755, actual_cost=2755, expected_path_length=500, actual_path_length=500, pushes=500, copied_elements=125249, time_ms=0.201208, correctness=PASS
+V=500: median=0.201208 ms, range=[0.200250, 0.206125] ms
+V=1000, repetition=1, expected_cost=5513, actual_cost=5513, expected_path_length=1000, actual_path_length=1000, pushes=1000, copied_elements=500499, time_ms=0.616334, correctness=PASS
+V=1000, repetition=2, expected_cost=5365, actual_cost=5365, expected_path_length=1000, actual_path_length=1000, pushes=1000, copied_elements=500499, time_ms=0.611125, correctness=PASS
+V=1000, repetition=3, expected_cost=5348, actual_cost=5348, expected_path_length=1000, actual_path_length=1000, pushes=1000, copied_elements=500499, time_ms=0.605375, correctness=PASS
+V=1000, repetition=4, expected_cost=5524, actual_cost=5524, expected_path_length=1000, actual_path_length=1000, pushes=1000, copied_elements=500499, time_ms=0.597500, correctness=PASS
+V=1000, repetition=5, expected_cost=5427, actual_cost=5427, expected_path_length=1000, actual_path_length=1000, pushes=1000, copied_elements=500499, time_ms=0.611459, correctness=PASS
+V=1000: median=0.611125 ms, range=[0.597500, 0.616334] ms
+All 15 measured cases passed correctness checks.
+Command: /Users/lakshyakumar/algorithms/.venv/bin/python3 -m pytest -v tests/test_a_star.py
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 2 items
+
+tests/test_a_star.py::test_a_star_documented_example PASSED              [ 50%]
+tests/test_a_star.py::test_a_star_neighboring_example PASSED             [100%]
+
+============================== 2 passed in 0.02s ===============================
+pytest exit code: 0

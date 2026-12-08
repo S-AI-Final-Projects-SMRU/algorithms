@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 2 items
+
+tests/test_a_star.py::test_a_star_documented_example PASSED              [ 50%]
+tests/test_a_star.py::test_a_star_neighboring_example PASSED             [100%]
+
+============================== 2 passed in 0.03s ===============================
