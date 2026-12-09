@@ -1,0 +1,368 @@
+R24-T004 - Node Invariant Verification
+
+Command: python3 work/R24-T004/check.py
+Python version: 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+Pytest version: 9.2.0
+Fixed random seed: 42
+Focused pytest command: ['/Users/lakshyakumar/algorithms/.venv/bin/python3', '-m', 'pytest', '-v', '-s', 'tests/test_node_invariants.py']
+
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/lakshyakumar/algorithms
+configfile: pyproject.toml
+collecting ... collected 105 items
+
+tests/test_node_invariants.py::test_three_distinct_nodes Input: ['A', 'B', 'C'] | Expected: ['A', 'B', 'C'] | Actual: ['A', 'B', 'C'] | Terminated: True | Unique nodes: 3
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_empty_list Input: [] | Expected: [] | Actual: [] | Terminated: True | Unique nodes: 0
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_single_node Input: ['A'] | Expected: ['A'] | Actual: ['A'] | Terminated: True | Unique nodes: 1
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_duplicate_values Input: ['A', 'A', 'A'] | Expected: ['A', 'A', 'A'] | Actual: ['A', 'A', 'A'] | Terminated: True | Unique nodes: 3
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_mutable_value_ownership Input: [[1, 2], {'key': 3}, [1, 2]] | Expected: [[1, 2], {'key': 3}, [1, 2]] | Actual: [[1, 2], {'key': 3}, [1, 2]] | Terminated: True | Unique nodes: 3
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values0] Input: [-10, -2, -3, -3] | Expected: [-10, -2, -3, -3] | Actual: [-10, -2, -3, -3] | Terminated: True | Unique nodes: 4
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values1] Input: [-7, 7, -8, 8, 3] | Expected: [-7, 7, -8, 8, 3] | Actual: [-7, 7, -8, 8, 3] | Terminated: True | Unique nodes: 5
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values2] Input: [-10, -8] | Expected: [-10, -8] | Actual: [-10, -8] | Terminated: True | Unique nodes: 2
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values3] Input: [-3, 6, 9, -10, 7, -4, 10] | Expected: [-3, 6, 9, -10, 7, -4, 10] | Actual: [-3, 6, 9, -10, 7, -4, 10] | Terminated: True | Unique nodes: 7
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values4] Input: [3, -3, 4, 8, -2, -10, -5, 3, 0, -2, -6, -4, 0, -7, -8, 2, -7, 1] | Expected: [3, -3, 4, 8, -2, -10, -5, 3, 0, -2, -6, -4, 0, -7, -8, 2, -7, 1] | Actual: [3, -3, 4, 8, -2, -10, -5, 3, 0, -2, -6, -4, 0, -7, -8, 2, -7, 1] | Terminated: True | Unique nodes: 18
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values5] Input: [9, -2, -9, 4, 7, -7, 2, -8, 7, -1, 10, 9] | Expected: [9, -2, -9, 4, 7, -7, 2, -8, 7, -1, 10, 9] | Actual: [9, -2, -9, 4, 7, -7, 2, -8, 7, -1, 10, 9] | Terminated: True | Unique nodes: 12
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values6] Input: [8, -4, -8, -9, -3, -1, -8, -3, -7, 2, -2, 4] | Expected: [8, -4, -8, -9, -3, -1, -8, -3, -7, 2, -2, 4] | Actual: [8, -4, -8, -9, -3, -1, -8, -3, -7, 2, -2, 4] | Terminated: True | Unique nodes: 12
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values7] Input: [-5, 1, 1, -4, -2, 10, -8, 9, 10, -5, 7, -3] | Expected: [-5, 1, 1, -4, -2, 10, -8, 9, 10, -5, 7, -3] | Actual: [-5, 1, 1, -4, -2, 10, -8, 9, 10, -5, 7, -3] | Terminated: True | Unique nodes: 12
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values8] Input: [4, 2, -2, 10, 7, -3] | Expected: [4, 2, -2, 10, 7, -3] | Actual: [4, 2, -2, 10, 7, -3] | Terminated: True | Unique nodes: 6
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values9] Input: [-9, -3, -9, 0, 2, -2, -8, -4, 8, 0, -4] | Expected: [-9, -3, -9, 0, 2, -2, -8, -4, 8, 0, -4] | Actual: [-9, -3, -9, 0, 2, -2, -8, -4, 8, 0, -4] | Terminated: True | Unique nodes: 11
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values10] Input: [2, 10, 4, -6, -2, -6, -3, 7, 7, -2, 8, 3, 8, 2, 1, -3] | Expected: [2, 10, 4, -6, -2, -6, -3, 7, 7, -2, 8, 3, 8, 2, 1, -3] | Actual: [2, 10, 4, -6, -2, -6, -3, 7, 7, -2, 8, 3, 8, 2, 1, -3] | Terminated: True | Unique nodes: 16
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values11] Input: [6, 5, -8, -9, -7] | Expected: [6, 5, -8, -9, -7] | Actual: [6, 5, -8, -9, -7] | Terminated: True | Unique nodes: 5
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values12] Input: [10, -5, 3, 9, -8] | Expected: [10, -5, 3, 9, -8] | Actual: [10, -5, 3, 9, -8] | Terminated: True | Unique nodes: 5
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values13] Input: [2, 9, 4, 6, -2, 7, -10, -7, 7, -2, 10, 0, -7] | Expected: [2, 9, 4, 6, -2, 7, -10, -7, 7, -2, 10, 0, -7] | Actual: [2, 9, 4, 6, -2, 7, -10, -7, 7, -2, 10, 0, -7] | Terminated: True | Unique nodes: 13
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values14] Input: [3, -5, 4, -10, -2, 6, -5, 6, -7, 10] | Expected: [3, -5, 4, -10, -2, 6, -5, 6, -7, 10] | Actual: [3, -5, 4, -10, -2, 6, -5, 6, -7, 10] | Terminated: True | Unique nodes: 10
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values15] Input: [10, 6, 9, -4, -6, 1, -5, 7, 6, -10] | Expected: [10, 6, 9, -4, -6, 1, -5, 7, 6, -10] | Actual: [10, 6, 9, -4, -6, 1, -5, 7, 6, -10] | Terminated: True | Unique nodes: 10
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values16] Input: [0, 5, -10, -7, 1, -1, -3, -9, -3, 8, -8, -8, 5, -8, 7, -6, -6, 5, 7, -5] | Expected: [0, 5, -10, -7, 1, -1, -3, -9, -3, 8, -8, -8, 5, -8, 7, -6, -6, 5, 7, -5] | Actual: [0, 5, -10, -7, 1, -1, -3, -9, -3, 8, -8, -8, 5, -8, 7, -6, -6, 5, 7, -5] | Terminated: True | Unique nodes: 20
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values17] Input: [6, 9, 3, -4, 7, -4, -1, 2, 10] | Expected: [6, 9, 3, -4, 7, -4, -1, 2, 10] | Actual: [6, 9, 3, -4, 7, -4, -1, 2, 10] | Terminated: True | Unique nodes: 9
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values18] Input: [4, 6, 4, -7, -3, -3, -8, 0, -10, 8, 7, -3] | Expected: [4, 6, 4, -7, -3, -3, -8, 0, -10, 8, 7, -3] | Actual: [4, 6, 4, -7, -3, -3, -8, 0, -10, 8, 7, -3] | Terminated: True | Unique nodes: 12
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values19] Input: [-3, -10, -8, 10, -9, -3, -8, -9, 0, -8, 6, -3, -2, 5, -4, 7, -6, 8, 8] | Expected: [-3, -10, -8, 10, -9, -3, -8, -9, 0, -8, 6, -3, -2, 5, -4, 7, -6, 8, 8] | Actual: [-3, -10, -8, 10, -9, -3, -8, -9, 0, -8, 6, -3, -2, 5, -4, 7, -6, 8, 8] | Terminated: True | Unique nodes: 19
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values20] Input: [-3, 5, 3, -4, -7, -7, 3, 1, 3, 3, 4, -9, 10, 10, -7, -9] | Expected: [-3, 5, 3, -4, -7, -7, 3, 1, 3, 3, 4, -9, 10, 10, -7, -9] | Actual: [-3, 5, 3, -4, -7, -7, 3, 1, 3, 3, 4, -9, 10, 10, -7, -9] | Terminated: True | Unique nodes: 16
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values21] Input: [0, -7, -3, -4, -4, 7, 4, -6, 3, -5, -2, 4, -3] | Expected: [0, -7, -3, -4, -4, 7, 4, -6, 3, -5, -2, 4, -3] | Actual: [0, -7, -3, -4, -4, 7, 4, -6, 3, -5, -2, 4, -3] | Terminated: True | Unique nodes: 13
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values22] Input: [4, 7, -7] | Expected: [4, 7, -7] | Actual: [4, 7, -7] | Terminated: True | Unique nodes: 3
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values23] Input: [10, 7] | Expected: [10, 7] | Actual: [10, 7] | Terminated: True | Unique nodes: 2
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values24] Input: [-8] | Expected: [-8] | Actual: [-8] | Terminated: True | Unique nodes: 1
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values25] Input: [-5, 3, 5, 5, -4, 2, -9, -5] | Expected: [-5, 3, 5, 5, -4, 2, -9, -5] | Actual: [-5, 3, 5, 5, -4, 2, -9, -5] | Terminated: True | Unique nodes: 8
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values26] Input: [-10, 2, -2, 4, -1, 3, 7, 5, -6, -4, -1, -4, -9] | Expected: [-10, 2, -2, 4, -1, 3, 7, 5, -6, -4, -1, -4, -9] | Actual: [-10, 2, -2, 4, -1, 3, 7, 5, -6, -4, -1, -4, -9] | Terminated: True | Unique nodes: 13
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values27] Input: [7, -9, 0, -9, -9, 8, 5, 6, 6, -5, -9, 6, -8, -5, -8, 9, -8, -3, 2] | Expected: [7, -9, 0, -9, -9, 8, 5, 6, 6, -5, -9, 6, -8, -5, -8, 9, -8, -3, 2] | Actual: [7, -9, 0, -9, -9, 8, 5, 6, 6, -5, -9, 6, -8, -5, -8, 9, -8, -3, 2] | Terminated: True | Unique nodes: 19
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values28] Input: [8, -3, 8, 9] | Expected: [8, -3, 8, 9] | Actual: [8, -3, 8, 9] | Terminated: True | Unique nodes: 4
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values29] Input: [9, -8] | Expected: [9, -8] | Actual: [9, -8] | Terminated: True | Unique nodes: 2
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values30] Input: [8, 8, 6, 0, -2, -4, 0, -3, -2, 2, -6, 10, -1, 4] | Expected: [8, 8, 6, 0, -2, -4, 0, -3, -2, 2, -6, 10, -1, 4] | Actual: [8, 8, 6, 0, -2, -4, 0, -3, -2, 2, -6, 10, -1, 4] | Terminated: True | Unique nodes: 14
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values31] Input: [-8, -10, 4, 9, 8, -7, -8, 7, -4, 6, -2] | Expected: [-8, -10, 4, 9, 8, -7, -8, 7, -4, 6, -2] | Actual: [-8, -10, 4, 9, 8, -7, -8, 7, -4, 6, -2] | Terminated: True | Unique nodes: 11
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values32] Input: [1, -8, -3, 1, -1] | Expected: [1, -8, -3, 1, -1] | Actual: [1, -8, -3, 1, -1] | Terminated: True | Unique nodes: 5
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values33] Input: [4, 7, -1, 9, 10, 6] | Expected: [4, 7, -1, 9, 10, 6] | Actual: [4, 7, -1, 9, 10, 6] | Terminated: True | Unique nodes: 6
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values34] Input: [7] | Expected: [7] | Actual: [7] | Terminated: True | Unique nodes: 1
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values35] Input: [-7, -6, -2, -7, -7, 7, -6, -2, -1, 9] | Expected: [-7, -6, -2, -7, -7, 7, -6, -2, -1, 9] | Actual: [-7, -6, -2, -7, -7, 7, -6, -2, -1, 9] | Terminated: True | Unique nodes: 10
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values36] Input: [0, -4, 10, -2, 6, 5, -2] | Expected: [0, -4, 10, -2, 6, 5, -2] | Actual: [0, -4, 10, -2, 6, 5, -2] | Terminated: True | Unique nodes: 7
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values37] Input: [-8, 10] | Expected: [-8, 10] | Actual: [-8, 10] | Terminated: True | Unique nodes: 2
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values38] Input: [-2, -9, -10, 0, -6, 10, -2, -5, 4, 7, 3, 7, -10, -7] | Expected: [-2, -9, -10, 0, -6, 10, -2, -5, 4, 7, 3, 7, -10, -7] | Actual: [-2, -9, -10, 0, -6, 10, -2, -5, 4, 7, 3, 7, -10, -7] | Terminated: True | Unique nodes: 14
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values39] Input: [-6, 7, -9] | Expected: [-6, 7, -9] | Actual: [-6, 7, -9] | Terminated: True | Unique nodes: 3
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values40] Input: [8, 7, -6, 3, -6, -9, -1, 1, -9, 1, -4, -3] | Expected: [8, 7, -6, 3, -6, -9, -1, 1, -9, 1, -4, -3] | Actual: [8, 7, -6, 3, -6, -9, -1, 1, -9, 1, -4, -3] | Terminated: True | Unique nodes: 12
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values41] Input: [1, 7, 3, 9] | Expected: [1, 7, 3, 9] | Actual: [1, 7, 3, 9] | Terminated: True | Unique nodes: 4
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values42] Input: [-3, -5, -5, 3, -10] | Expected: [-3, -5, -5, 3, -10] | Actual: [-3, -5, -5, 3, -10] | Terminated: True | Unique nodes: 5
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values43] Input: [0, 3, -3, -2, -5, -7] | Expected: [0, 3, -3, -2, -5, -7] | Actual: [0, 3, -3, -2, -5, -7] | Terminated: True | Unique nodes: 6
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values44] Input: [-9, 5, -3, -4, 4, 1, -1, -3, -3, -10, -4, 2, 0] | Expected: [-9, 5, -3, -4, 4, 1, -1, -3, -3, -10, -4, 2, 0] | Actual: [-9, 5, -3, -4, 4, 1, -1, -3, -3, -10, -4, 2, 0] | Terminated: True | Unique nodes: 13
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values45] Input: [-8, -2, 1, 10, 6, 2, 7, 0, -10] | Expected: [-8, -2, 1, 10, 6, 2, 7, 0, -10] | Actual: [-8, -2, 1, 10, 6, 2, 7, 0, -10] | Terminated: True | Unique nodes: 9
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values46] Input: [-2, -5, 8, -2] | Expected: [-2, -5, 8, -2] | Actual: [-2, -5, 8, -2] | Terminated: True | Unique nodes: 4
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values47] Input: [-7, 9] | Expected: [-7, 9] | Actual: [-7, 9] | Terminated: True | Unique nodes: 2
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values48] Input: [1, 0, 3, 9, 6, -7, 2, 8, -4, -2, -9, 3, -10, 6] | Expected: [1, 0, 3, 9, 6, -7, 2, 8, -4, -2, -9, 3, -10, 6] | Actual: [1, 0, 3, 9, 6, -7, 2, 8, -4, -2, -9, 3, -10, 6] | Terminated: True | Unique nodes: 14
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values49] Input: [-4, 1, 3, -8, 0, 9, 0, -7, -1, 6, -1, 3, 0, 2, -1, 7, -6, -4] | Expected: [-4, 1, 3, -8, 0, 9, 0, -7, -1, 6, -1, 3, 0, 2, -1, 7, -6, -4] | Actual: [-4, 1, 3, -8, 0, 9, 0, -7, -1, 6, -1, 3, 0, 2, -1, 7, -6, -4] | Terminated: True | Unique nodes: 18
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values50] Input: [2, -5, 9, 8, -1, 2, 7, -10, -1, -1, -4, 3, 8, 9] | Expected: [2, -5, 9, 8, -1, 2, 7, -10, -1, -1, -4, 3, 8, 9] | Actual: [2, -5, 9, 8, -1, 2, 7, -10, -1, -1, -4, 3, 8, 9] | Terminated: True | Unique nodes: 14
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values51] Input: [4, 4, 4, -4, 6, 5, -5, -8, -1, 6, 10] | Expected: [4, 4, 4, -4, 6, 5, -5, -8, -1, 6, 10] | Actual: [4, 4, 4, -4, 6, 5, -5, -8, -1, 6, 10] | Terminated: True | Unique nodes: 11
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values52] Input: [0, -8, -3, -1, -3, -4, -6, -10, -9, -3, 5, 9, -8, 4, 3, 10, 8, -4, 2, 5] | Expected: [0, -8, -3, -1, -3, -4, -6, -10, -9, -3, 5, 9, -8, 4, 3, 10, 8, -4, 2, 5] | Actual: [0, -8, -3, -1, -3, -4, -6, -10, -9, -3, 5, 9, -8, 4, 3, 10, 8, -4, 2, 5] | Terminated: True | Unique nodes: 20
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values53] Input: [-3, -6, 10, -10, -7, 3, -3, -5, 6, 4, -9, 7, -3] | Expected: [-3, -6, 10, -10, -7, 3, -3, -5, 6, 4, -9, 7, -3] | Actual: [-3, -6, 10, -10, -7, 3, -3, -5, 6, 4, -9, 7, -3] | Terminated: True | Unique nodes: 13
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values54] Input: [4, -6, 4, 6] | Expected: [4, -6, 4, 6] | Actual: [4, -6, 4, 6] | Terminated: True | Unique nodes: 4
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values55] Input: [9, 0, 4, 9, 6, 3, 7, 4, -5, 5, 4, -2, -3, 10, -2, 6, 5, 10] | Expected: [9, 0, 4, 9, 6, 3, 7, 4, -5, 5, 4, -2, -3, 10, -2, 6, 5, 10] | Actual: [9, 0, 4, 9, 6, 3, 7, 4, -5, 5, 4, -2, -3, 10, -2, 6, 5, 10] | Terminated: True | Unique nodes: 18
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values56] Input: [-2, 4, -8, -1, -3, -2, 0, 0] | Expected: [-2, 4, -8, -1, -3, -2, 0, 0] | Actual: [-2, 4, -8, -1, -3, -2, 0, 0] | Terminated: True | Unique nodes: 8
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values57] Input: [-8, -6, -6, -3, 2, -6, -4, -8, 3, 3, 0, 7, 4, 3, -9, -4, 3, 2] | Expected: [-8, -6, -6, -3, 2, -6, -4, -8, 3, 3, 0, 7, 4, 3, -9, -4, 3, 2] | Actual: [-8, -6, -6, -3, 2, -6, -4, -8, 3, 3, 0, 7, 4, 3, -9, -4, 3, 2] | Terminated: True | Unique nodes: 18
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values58] Input: [-10, 8, 2, 5, -10, 1, -1, 2, 3, 7, 7, 9, -3, 5, -3, -2, 3, 5, -10] | Expected: [-10, 8, 2, 5, -10, 1, -1, 2, 3, 7, 7, 9, -3, 5, -3, -2, 3, 5, -10] | Actual: [-10, 8, 2, 5, -10, 1, -1, 2, 3, 7, 7, 9, -3, 5, -3, -2, 3, 5, -10] | Terminated: True | Unique nodes: 19
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values59] Input: [0, 2, -5, 4, -6, 9, 7, -10, 2, 8, 8, -10, -8] | Expected: [0, 2, -5, 4, -6, 9, 7, -10, 2, 8, 8, -10, -8] | Actual: [0, 2, -5, 4, -6, 9, 7, -10, 2, 8, 8, -10, -8] | Terminated: True | Unique nodes: 13
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values60] Input: [-6, 4, -5, -9, -2, 2, 0, -4, 4, 0, 0, 2, -2, 3] | Expected: [-6, 4, -5, -9, -2, 2, 0, -4, 4, 0, 0, 2, -2, 3] | Actual: [-6, 4, -5, -9, -2, 2, 0, -4, 4, 0, 0, 2, -2, 3] | Terminated: True | Unique nodes: 14
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values61] Input: [-8, 5, -10, 7, -9, 1, -3, 10, -8] | Expected: [-8, 5, -10, 7, -9, 1, -3, 10, -8] | Actual: [-8, 5, -10, 7, -9, 1, -3, 10, -8] | Terminated: True | Unique nodes: 9
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values62] Input: [-10, -3] | Expected: [-10, -3] | Actual: [-10, -3] | Terminated: True | Unique nodes: 2
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values63] Input: [-10, 9, -6, -3, -6, 5, -7] | Expected: [-10, 9, -6, -3, -6, 5, -7] | Actual: [-10, 9, -6, -3, -6, 5, -7] | Terminated: True | Unique nodes: 7
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values64] Input: [-4, 4, -2, 1, -5, 9, 9, -7, -5, -1, -7, 8, -10, -1, 8, 2, 2, -4, -8] | Expected: [-4, 4, -2, 1, -5, 9, 9, -7, -5, -1, -7, 8, -10, -1, 8, 2, 2, -4, -8] | Actual: [-4, 4, -2, 1, -5, 9, 9, -7, -5, -1, -7, 8, -10, -1, 8, 2, 2, -4, -8] | Terminated: True | Unique nodes: 19
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values65] Input: [10, -3, -7, -1, 9, -7, 8, -9, 1, 7, 3, 1, -8, 6, 10, 0, -10, 3, 5] | Expected: [10, -3, -7, -1, 9, -7, 8, -9, 1, 7, 3, 1, -8, 6, 10, 0, -10, 3, 5] | Actual: [10, -3, -7, -1, 9, -7, 8, -9, 1, 7, 3, 1, -8, 6, 10, 0, -10, 3, 5] | Terminated: True | Unique nodes: 19
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values66] Input: [3, 1, 10, 4] | Expected: [3, 1, 10, 4] | Actual: [3, 1, 10, 4] | Terminated: True | Unique nodes: 4
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values67] Input: [3, -5, 6, 10, -2] | Expected: [3, -5, 6, 10, -2] | Actual: [3, -5, 6, 10, -2] | Terminated: True | Unique nodes: 5
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values68] Input: [7, 5, 4, 3, 8, -2, 0, -3, -8, -2, 4, -3, 4, 8, 9, 2, 0, -10, 5, 0] | Expected: [7, 5, 4, 3, 8, -2, 0, -3, -8, -2, 4, -3, 4, 8, 9, 2, 0, -10, 5, 0] | Actual: [7, 5, 4, 3, 8, -2, 0, -3, -8, -2, 4, -3, 4, 8, 9, 2, 0, -10, 5, 0] | Terminated: True | Unique nodes: 20
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values69] Input: [5, -4, 1, -2, 0, -2] | Expected: [5, -4, 1, -2, 0, -2] | Actual: [5, -4, 1, -2, 0, -2] | Terminated: True | Unique nodes: 6
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values70] Input: [-2, 7, -10, 6, -4, -8, -3, 3, 5, 7, -3, 5, 10, 5, 4, -10, -8, -1, -3, 2] | Expected: [-2, 7, -10, 6, -4, -8, -3, 3, 5, 7, -3, 5, 10, 5, 4, -10, -8, -1, -3, 2] | Actual: [-2, 7, -10, 6, -4, -8, -3, 3, 5, 7, -3, 5, 10, 5, 4, -10, -8, -1, -3, 2] | Terminated: True | Unique nodes: 20
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values71] Input: [-1, 8, 1, 5, 7, 6, 1, 3] | Expected: [-1, 8, 1, 5, 7, 6, 1, 3] | Actual: [-1, 8, 1, 5, 7, 6, 1, 3] | Terminated: True | Unique nodes: 8
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values72] Input: [0, 1, 4, -2, -1, -2, -3, -7, -4, 0, -7, 7, -5, -4, -4, 5, -2, 8] | Expected: [0, 1, 4, -2, -1, -2, -3, -7, -4, 0, -7, 7, -5, -4, -4, 5, -2, 8] | Actual: [0, 1, 4, -2, -1, -2, -3, -7, -4, 0, -7, 7, -5, -4, -4, 5, -2, 8] | Terminated: True | Unique nodes: 18
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values73] Input: [9, -1, -7, -4, -1, -3, 1, -5, -1, -10, 7, -6, -2, -9, -9, 7, -1] | Expected: [9, -1, -7, -4, -1, -3, 1, -5, -1, -10, 7, -6, -2, -9, -9, 7, -1] | Actual: [9, -1, -7, -4, -1, -3, 1, -5, -1, -10, 7, -6, -2, -9, -9, 7, -1] | Terminated: True | Unique nodes: 17
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values74] Input: [10, 5, -7, -10, 8] | Expected: [10, 5, -7, -10, 8] | Actual: [10, 5, -7, -10, 8] | Terminated: True | Unique nodes: 5
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values75] Input: [5, 5, 4, 0, -5, -9, -2, 5, -7, -8] | Expected: [5, 5, 4, 0, -5, -9, -2, 5, -7, -8] | Actual: [5, 5, 4, 0, -5, -9, -2, 5, -7, -8] | Terminated: True | Unique nodes: 10
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values76] Input: [5, -8, 8, 10, -9, -6, -6, 8, -1, -8, -3, -7, 7] | Expected: [5, -8, 8, 10, -9, -6, -6, 8, -1, -8, -3, -7, 7] | Actual: [5, -8, 8, 10, -9, -6, -6, 8, -1, -8, -3, -7, 7] | Terminated: True | Unique nodes: 13
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values77] Input: [9, 9, 9, -3, 6, 2, 4, 4, -1, 8, 3, -1, 8, 9] | Expected: [9, 9, 9, -3, 6, 2, 4, 4, -1, 8, 3, -1, 8, 9] | Actual: [9, 9, 9, -3, 6, 2, 4, 4, -1, 8, 3, -1, 8, 9] | Terminated: True | Unique nodes: 14
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values78] Input: [9, -7] | Expected: [9, -7] | Actual: [9, -7] | Terminated: True | Unique nodes: 2
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values79] Input: [10, -4, -2, -8, -5, -3, -5] | Expected: [10, -4, -2, -8, -5, -3, -5] | Actual: [10, -4, -2, -8, -5, -3, -5] | Terminated: True | Unique nodes: 7
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values80] Input: [-8, -5, -10, 3, 4, 9, 5, -1, -9, -3, -1, -1, 4, -8, -3, -2, 10, 8] | Expected: [-8, -5, -10, 3, 4, 9, 5, -1, -9, -3, -1, -1, 4, -8, -3, -2, 10, 8] | Actual: [-8, -5, -10, 3, 4, 9, 5, -1, -9, -3, -1, -1, 4, -8, -3, -2, 10, 8] | Terminated: True | Unique nodes: 18
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values81] Input: [3, -7, 7, -3, 10, -6, -2] | Expected: [3, -7, 7, -3, 10, -6, -2] | Actual: [3, -7, 7, -3, 10, -6, -2] | Terminated: True | Unique nodes: 7
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values82] Input: [-8, -9, -5, -1, 9] | Expected: [-8, -9, -5, -1, 9] | Actual: [-8, -9, -5, -1, 9] | Terminated: True | Unique nodes: 5
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values83] Input: [-1, 4, -7, 4, -1, 2, -2, 6, 7, 5, 4, -8, 9, -9, 3, 0, 9, -2, -10] | Expected: [-1, 4, -7, 4, -1, 2, -2, 6, 7, 5, 4, -8, 9, -9, 3, 0, 9, -2, -10] | Actual: [-1, 4, -7, 4, -1, 2, -2, 6, 7, 5, 4, -8, 9, -9, 3, 0, 9, -2, -10] | Terminated: True | Unique nodes: 19
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values84] Input: [-3, 8, 8] | Expected: [-3, 8, 8] | Actual: [-3, 8, 8] | Terminated: True | Unique nodes: 3
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values85] Input: [-2] | Expected: [-2] | Actual: [-2] | Terminated: True | Unique nodes: 1
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values86] Input: [-9, -5, 5, 6, 10, 4, -2, -5, 8, 3, 10, 5, -8, 5, 1, 3, 0, 0, -7] | Expected: [-9, -5, 5, 6, 10, 4, -2, -5, 8, 3, 10, 5, -8, 5, 1, 3, 0, 0, -7] | Actual: [-9, -5, 5, 6, 10, 4, -2, -5, 8, 3, 10, 5, -8, 5, 1, 3, 0, 0, -7] | Terminated: True | Unique nodes: 19
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values87] Input: [0, 3, 5, -1, 2, 7] | Expected: [0, 3, 5, -1, 2, 7] | Actual: [0, 3, 5, -1, 2, 7] | Terminated: True | Unique nodes: 6
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values88] Input: [4, -8] | Expected: [4, -8] | Actual: [4, -8] | Terminated: True | Unique nodes: 2
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values89] Input: [-2, 0, -7, 2, 6, -10, 7, 4, 3, -9, -4] | Expected: [-2, 0, -7, 2, 6, -10, 7, 4, 3, -9, -4] | Actual: [-2, 0, -7, 2, 6, -10, 7, 4, 3, -9, -4] | Terminated: True | Unique nodes: 11
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values90] Input: [1, 9, 5, 10, 4, -9, -4, -2, 7, -6, -1, 4, 5, -7, -10, 10, 9] | Expected: [1, 9, 5, 10, 4, -9, -4, -2, 7, -6, -1, 4, 5, -7, -10, 10, 9] | Actual: [1, 9, 5, 10, 4, -9, -4, -2, 7, -6, -1, 4, 5, -7, -10, 10, 9] | Terminated: True | Unique nodes: 17
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values91] Input: [-5, -1, 7, -10, 7, 3, -8, -3] | Expected: [-5, -1, 7, -10, 7, 3, -8, -3] | Actual: [-5, -1, 7, -10, 7, 3, -8, -3] | Terminated: True | Unique nodes: 8
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values92] Input: [4, -7, 10, -6] | Expected: [4, -7, 10, -6] | Actual: [4, -7, 10, -6] | Terminated: True | Unique nodes: 4
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values93] Input: [-1, 6, -2, 3, 5, 5, -3, 4, 7, -6, 2, -4, 9, 6, -6, -8] | Expected: [-1, 6, -2, 3, 5, 5, -3, 4, 7, -6, 2, -4, 9, 6, -6, -8] | Actual: [-1, 6, -2, 3, 5, 5, -3, 4, 7, -6, 2, -4, 9, 6, -6, -8] | Terminated: True | Unique nodes: 16
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values94] Input: [3, 0, 6, -2, -10, -1, -1, 8, 8] | Expected: [3, 0, 6, -2, -10, -1, -1, 8, 8] | Actual: [3, 0, 6, -2, -10, -1, -1, 8, 8] | Terminated: True | Unique nodes: 9
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values95] Input: [-6, 4, 7, 5, 1, 0, 7, 7, 2, 4, 0, -4, -3, 8, 2, -3] | Expected: [-6, 4, 7, 5, 1, 0, 7, 7, 2, 4, 0, -4, -3, 8, 2, -3] | Actual: [-6, 4, 7, 5, 1, 0, 7, 7, 2, 4, 0, -4, -3, 8, 2, -3] | Terminated: True | Unique nodes: 16
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values96] Input: [-9, 0, 5, 2, 2, 10, -6, 5, -9, -6, 6, 8, 0, -7] | Expected: [-9, 0, 5, 2, 2, 10, -6, 5, -9, -6, 6, 8, 0, -7] | Actual: [-9, 0, 5, 2, 2, 10, -6, 5, -9, -6, 6, 8, 0, -7] | Terminated: True | Unique nodes: 14
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values97] Input: [-7, 6, 4, -10, -6, 3, 10, -6, -8, 5, -2, 0, 9, 2, 10] | Expected: [-7, 6, 4, -10, -6, 3, 10, -6, -8, 5, -2, 0, 9, 2, 10] | Actual: [-7, 6, 4, -10, -6, 3, 10, -6, -8, 5, -2, 0, 9, 2, 10] | Terminated: True | Unique nodes: 15
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values98] Input: [0, 7, 2] | Expected: [0, 7, 2] | Actual: [0, 7, 2] | Terminated: True | Unique nodes: 3
+Value ownership and node links: preserved
+PASSED
+tests/test_node_invariants.py::test_generated_chains[values99] Input: [10, 5, 7, -9, 9, -8, -3, 10, -1, -3, -8] | Expected: [10, 5, 7, -9, 9, -8, -3, 10, -1, -3, -8] | Actual: [10, 5, 7, -9, 9, -8, -3, 10, -1, -3, -8] | Terminated: True | Unique nodes: 11
+Value ownership and node links: preserved
+PASSED
+
+============================= 105 passed in 0.03s ==============================
+
+
+Normal test exit code: 0
+
+Mutation Testing
+Original: self.next: Node | None = None
+Mutated: self.next: Node | None = self
+Command: ['/Users/lakshyakumar/algorithms/.venv/bin/python3', '-m', 'pytest', '-v', 'tests/test_node_invariants.py::test_three_distinct_nodes']
+Expected: 1 failed test, exit code 1
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/lakshyakumar/algorithms/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /private/var/folders/zs/6f_9l1v96t73yh_jt9wvzwx80000gn/T/tmpqg4trgew
+configfile: pyproject.toml
+collecting ... collected 1 item
+
+tests/test_node_invariants.py::test_three_distinct_nodes FAILED          [100%]
+
+=================================== FAILURES ===================================
+__________________________ test_three_distinct_nodes ___________________________
+tests/test_node_invariants.py:55: in test_three_distinct_nodes
+    check_chain(["A", "B", "C"])
+tests/test_node_invariants.py:13: in check_chain
+    assert node.next is None
+E   assert <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0> is None
+E    +  where <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0> = <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0>.next
+=========================== short test summary info ============================
+FAILED tests/test_node_invariants.py::test_three_distinct_nodes - assert <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0> is None
+ +  where <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0> = <algorithms.linked_list.is_cyclic.Node object at 0x1070f1fd0>.next
+============================== 1 failed in 0.03s ===============================
+
+
+Actual exit code: 1
+Mutation detected: True
+
+Final exit code: 0
