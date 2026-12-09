@@ -29,7 +29,7 @@ PASSED
 tests/test_graph.py::TestMaximumFlowBfs::test_maximum_flow_bfs PASSED
 tests/test_graph.py::TestMaximumFlowDfs::test_maximum_flow_dfs PASSED
 
-======================= 6 passed, 36 deselected in 0.03s =======================
+======================= 6 passed, 36 deselected in 0.04s =======================
 
 
 Final exit code: 0
