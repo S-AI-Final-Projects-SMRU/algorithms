@@ -6,8 +6,17 @@ Finds the shortest path in a weighted graph using a heuristic function.
 Reference: https://en.wikipedia.org/wiki/A*_search_algorithm
 
 Complexity:
-    Time:  O(E log V) with a binary heap
-    Space: O(V)
+    V is the number of vertices and E is the number of edges.
+    Worst-case time: O(V + E log(E + 1) + EV).
+    Worst-case auxiliary space: O(V + EV).
+
+    The heap may contain O(E) entries, each storing a path
+    of length O(V). Copying paths adds up to O(EV) work.
+    Assumes constant-time heuristic evaluation and average
+    constant-time hashing.
+
+    For a linear graph, path copying alone takes O(V^2)
+    time, although the heap contains at most one entry.
 """
 
 from __future__ import annotations
