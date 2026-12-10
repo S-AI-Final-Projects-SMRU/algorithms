@@ -402,6 +402,49 @@ class TestFactorial(unittest.TestCase):
         self.assertRaises(ValueError, factorial_recur, -42)
         self.assertRaises(ValueError, factorial_recur, 42, -1)
 
+    def test_factorial_fixture(self):
+        self.assertEqual(1, factorial(0))
+        self.assertEqual(1, factorial(1))
+        self.assertEqual(2, factorial(2))
+        self.assertEqual(120, factorial(5))
+
+    def test_factorial_negative_boundary(self):
+        self.assertRaises(ValueError, factorial, -1)
+
+    def test_factorial_invalid_n_type(self):
+        self.assertRaises(ValueError, factorial, 1.5)
+        self.assertRaises(ValueError, factorial, "5")
+        self.assertRaises(ValueError, factorial, None)
+
+    def test_factorial_invalid_mod_boundary(self):
+        self.assertRaises(ValueError, factorial, 5, -1)
+        self.assertRaises(ValueError, factorial, 5, 0)
+
+    def test_factorial_invalid_mod_type(self):
+        self.assertRaises(ValueError, factorial, 5, 1.5)
+        self.assertRaises(ValueError, factorial, 5, "2")
+
+    def test_factorial_mod_none(self):
+        self.assertEqual(120, factorial(5, None))
+
+    def test_factorial_mod_two(self):
+        self.assertEqual(1, factorial(0, 2))
+        self.assertEqual(1, factorial(1, 2))
+        self.assertEqual(0, factorial(2, 2))
+
+    def test_factorial_mod_interior(self):
+        self.assertEqual(1, factorial(3, 5))
+        self.assertEqual(0, factorial(5, 6))
+
+    def test_factorial_mod_one_at_zero(self):
+        self.assertEqual(0, factorial(0, 1))
+
+    def test_factorial_mod_one_at_one(self):
+        self.assertEqual(0, factorial(1, 1))
+
+    def test_factorial_mod_one_at_two(self):
+        self.assertEqual(0, factorial(2, 1))
+
 
 class TestHailstone(unittest.TestCase):
     """[summary]
