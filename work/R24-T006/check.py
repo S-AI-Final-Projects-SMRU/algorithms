@@ -55,7 +55,7 @@ def main():
     )
 
     output = WORK / f"{args.mode}.txt"
-    output.write_text(report, encoding="utf-8")
+    output.write_text("\n".join(line.rstrip() for line in report.splitlines()) + "\n", encoding="utf-8")
 
     print(report)
     print(f"Evidence saved: {output}")
