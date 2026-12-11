@@ -1,6 +1,11 @@
-from pathlib import Path
+"""Run focused AVL tests and save reproducible evidence."""
+
+import argparse
+import platform
+import shlex
 import subprocess
 import sys
+from pathlib import Path
 
 import pytest
 
@@ -8,46 +13,55 @@ import pytest
 ROOT = Path(__file__).resolve().parents[2]
 WORK = Path(__file__).resolve().parent
 
-if len(sys.argv) != 2 or sys.argv[1] not in (
-    "baseline", "evidence"
-):
-    sys.exit("Usage: check.py baseline|evidence")
+TARGETS = ['tests/test_r24_t006_traversal_contract.py', 'tests/test_data_structures.py::TestAvlTree', 'tests/test_avl_tree_refactor.py']
 
-phase = sys.argv[1]
 
-command = [
-    sys.executable,
-    "-m",
-    "pytest",
-    "-v",
-    "-s",
-    "tests/test_avl_tree_refactor.py",
-    "tests/test_data_structures.py::TestAvlTree",
-]
+def main():
+    parser = argparse.ArgumentParser()
 
-result = subprocess.run(
-    command,
-    cwd=ROOT,
-    capture_output=True,
-    text=True,
-)
+    parser.add_argument(
+        "mode",
+        nargs="?",
+        choices=("baseline", "evidence"),
+        default="evidence",
+    )
 
-report = "\n".join([
-    "R24-T006 - AVL Tree Refactoring",
-    f"Phase: {phase}",
-    f"Python version: {sys.version}",
-    f"Pytest version: {pytest.__version__}",
-    f"Command: {command!r}",
-    "",
-    result.stdout,
-    result.stderr,
-    f"Final exit code: {result.returncode}",
-])
+    args = parser.parse_args()
 
-(WORK / f"{phase}.txt").write_text(
-    report + "\n",
-    encoding="utf-8",
-)
+    command = [
+        sys.executable,
+        "-m",
+        "pytest",
+        "-v",
+        "-s",
+        *TARGETS,
+    ]
 
-print(report)
-sys.exit(result.returncode)
+    result = subprocess.run(
+        command,
+        cwd=ROOT,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+    )
+
+    report = (
+        f"Mode: {args.mode}\n"
+        f"Python: {platform.python_version()}\n"
+        f"Pytest: {pytest.__version__}\n"
+        f"Command: {shlex.join(command)}\n"
+        f"Exit code: {result.returncode}\n\n"
+        f"{result.stdout}"
+    )
+
+    output = WORK / f"{args.mode}.txt"
+    output.write_text(report, encoding="utf-8")
+
+    print(report)
+    print(f"Evidence saved: {output}")
+
+    return result.returncode
+
+
+if __name__ == "__main__":
+    sys.exit(main())
