@@ -112,12 +112,15 @@ class AvlTree:
         new_root.left.node = old_root
 
     def in_order_traverse(self):
-        """Return stored keys in ascending order without modifying the tree."""
-        if not self.node:
-            return []
+        """
+        In-order traversal of the tree
+        """
+        result = []
 
-        return [
-            *self.node.left.in_order_traverse(),
-            self.node.val,
-            *self.node.right.in_order_traverse(),
-        ]
+        if not self.node:
+            return result
+
+        result.extend(self.node.left.in_order_traverse())
+        result.append(self.node.val)
+        result.extend(self.node.right.in_order_traverse())
+        return result
