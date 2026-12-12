@@ -20,7 +20,36 @@ class _Node:
     Args:
         key: The key stored in this node.
         value: The value stored in this node.
-        next_node: Reference to the next node in the chain.
+        next_node: Initial value of the next attribute; None ends the chain.
+
+    Attributes:
+        next: Reference to the next node in the chain.
+
+    When a second, distinct key lands in an occupied bucket, a new
+    _Node is linked through the existing node's next attribute,
+    growing the chain by one node.
+
+    Examples:
+        >>> node = _Node('hello', 'world')
+        >>> node.key
+        'hello'
+        >>> node.value
+        'world'
+        >>> node.next is None
+        True
+        >>> node.next = _Node('python', 'language')
+        >>> node.next.key
+        'python'
+        >>> node.next.next is None
+        True
+
+        >>> table = SeparateChainingHashTable(size=1)
+        >>> table.put('hello', 'world')
+        >>> table.put('python', 'language')
+        >>> table._table[0].next.key == 'python'
+        True
+        >>> len(table) == 2
+        True
     """
 
     def __init__(
