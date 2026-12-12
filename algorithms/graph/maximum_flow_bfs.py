@@ -27,7 +27,7 @@ def maximum_flow_bfs(adjacency_matrix: list[list[int]]) -> int:
         adjacency_matrix: n*n capacity matrix.
 
     Returns:
-        The maximum flow value.
+        The maximum flow value; 0 if the sink is initially unreachable.
 
     Examples:
         >>> maximum_flow_bfs([[0, 10, 0], [0, 0, 10], [0, 0, 0]])
